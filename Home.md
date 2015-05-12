@@ -14,6 +14,8 @@ Most markup systems render to HTML. I was unable to find one that could render t
 
 See the Output.Inlines.Sample project for a minimal WPF application that illustrates the basic use of **Markout**.
 
+**Markout** is available as a set of NuGet packages. Just search for Markout on https://www.nuget.org/
+
 # More Information
 
 The README.md file has a description of the currently supported markup tag syntax and of the general organization of the program.
