@@ -12,7 +12,7 @@ Most markup systems render to HTML. I was unable to find one that could render t
 
 # Getting Started
 
-See the Output.Inlines.Sample project for a minimal WPF application that illustrates the basic use of **Markdown**.
+See the Output.Inlines.Sample project for a minimal WPF application that illustrates the basic use of **Markout**.
 
 # More Information
 
